@@ -64,6 +64,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Plenty](https://www.plenty.ag/) – Indoor vertical farming using fewer resources.
 - [Open Food Facts](https://world.openfoodfacts.org/) – Open database on food products and sustainability metrics.
 - [The Land Institute](https://landinstitute.org/) – Research on perennial crops and regenerative agriculture.
+- [MistCulture CEA Formulas](https://github.com/MistCulture/cea-formulas) - MIT-licensed reference implementations of hydroponic stoichiometry, Magnus-Tetens leaf-offset VPD, and PAR/DLI equations, paired with 31 free browser-private calculators at [mistculture.com/tools](https://mistculture.com/tools/).
 
 ## Circular Economy & Waste
 
