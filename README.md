@@ -60,6 +60,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Sustainable Agriculture & Food
 
+- [MistCulture CEA Formulas](https://github.com/MistCulture/cea-formulas) - MIT-licensed JS/Python implementations of hydroponic stoichiometry, Magnus-Tetens VPD, and PAR/DLI equations.
+
 - [Indigo Ag](https://www.indigoag.com/) – Tech-enabled agriculture for carbon sequestration.
 - [Plenty](https://www.plenty.ag/) – Indoor vertical farming using fewer resources.
 - [Open Food Facts](https://world.openfoodfacts.org/) – Open database on food products and sustainability metrics.
