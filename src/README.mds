@@ -1,41 +1,101 @@
-doc "Awesome Name" {
+doc "Awesome Climate Tech" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![DOI](https://zenodo.org/badge/1010864835.svg)](https://doi.org/10.5281/zenodo.19673090) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of high-quality resources, startups, tools, and frameworks driving innovation in climate technology.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Climate tech leverages technology to mitigate or adapt to climate change. This list includes innovations in carbon removal, clean energy, sustainable agriculture, circular economy, and more.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Overview & Reports" {
+    | - [Project Drawdown](https://drawdown.org/) – Solutions-based resource ranking the most impactful climate interventions.
+    | - [Climate Tech VC](https://climatetechvc.org/) – Newsletter and database covering startups and trends in climate tech.
+    | - [IEA – Energy Technology Perspectives](https://www.iea.org/topics/energy-technology-perspectives) – International reports on energy and tech for decarbonization.
+    | - [PwC State of Climate Tech](https://www.pwc.com/gx/en/services/sustainability/publications/state-of-climate-tech.html) – In-depth VC funding and innovation trends.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Startups & Companies" {
+    | - [Charm Industrial](https://charmindustrial.com/) – Carbon removal via bio-oil injection.
+    | - [Climeworks](https://climeworks.com/) – Direct air capture (DAC) of CO₂.
+    | - [Twelve](https://www.twelve.co/) – CO₂-to-products electrochemical conversion.
+    | - [Form Energy](https://formenergy.com/) – Long-duration energy storage solutions.
+    | - [Ampd Energy](https://www.ampd.energy/) – Battery-powered energy for construction sites.
+  }
+
+  section "Carbon Removal & Sequestration" {
+    | - [Heirloom](https://www.heirloomcarbon.com/) – Mineralization-based carbon capture.
+    | - [CarbonPlan](https://carbonplan.org/) – Open data and tools for evaluating carbon removal projects.
+    | - [Nori](https://nori.com/) – Marketplace for carbon removals using regenerative agriculture.
+    | - [OpenAir Collective](https://www.openaircollective.cc/) – Community for open-source carbon removal advocacy.
+  }
+
+  section "Renewable Energy" {
+    | - [Rewiring America](https://www.rewiringamerica.org/) – Nonprofit focused on electrification of everything.
+    | - [Solar Protocol](https://solarprotocol.net/) – Solar-powered, distributed web infrastructure.
+    | - [WattTime](https://www.watttime.org/) – Automated emissions reduction APIs for electricity usage.
+    | - [Clean Energy Buyers Alliance](https://cebuyers.org/) – Tools for companies to procure clean power.
+  }
+
+  section "Sustainable Agriculture & Food" {
+    | - [Indigo Ag](https://www.indigoag.com/) – Tech-enabled agriculture for carbon sequestration.
+    | - [Plenty](https://www.plenty.ag/) – Indoor vertical farming using fewer resources.
+    | - [Open Food Facts](https://world.openfoodfacts.org/) – Open database on food products and sustainability metrics.
+    | - [The Land Institute](https://landinstitute.org/) – Research on perennial crops and regenerative agriculture.
+  }
+
+  section "Circular Economy & Waste" {
+    | - [LanzaTech](https://www.lanzatech.com/) – Converts carbon waste into fuels and chemicals.
+    | - [Pachama](https://pachama.com/) – Satellite-based forest carbon monitoring.
+    | - [Loop](https://loopstore.com/) – Reusable packaging platform for major consumer brands.
+    | - [ReFED](https://refed.org/) – Data-driven nonprofit focused on reducing food waste.
+  }
+
+  section "Climate Finance & Carbon Markets" {
+    | - [Sylvera](https://www.sylvera.com/) – Carbon credit ratings using satellite and remote sensing.
+    | - [Patch](https://www.usepatch.com/) – API and infrastructure for carbon removal purchases.
+    | - [Climate Finance Tracker](https://climatefinance.org/) – Visualization of global climate funding flows.
+    | - [BeZero Carbon](https://bezerocarbon.com/) – Marketplace and analytics for voluntary carbon credits.
+  }
+
+  section "Climate Tech Accelerators" {
+    | - [Third Derivative](https://third-derivative.org/) – Climate tech accelerator by RMI.
+    | - [Elemental Excelerator](https://elementalexcelerator.com/) – Growth-stage support for climate and equity startups.
+    | - [Carbon13](https://carbonthirteen.com/) – Venture builder for carbon reduction and removal.
+    | - [Plug and Play Climate Tech](https://www.plugandplaytechcenter.com/climate-tech/) – Global innovation platform for climate startups.
+  }
+
+  section "Open Data & APIs" {
+    | - [OpenGHG](https://openghg.org/) – Collaborative platform for greenhouse gas data science.
+    | - [Berkeley Earth](https://berkeleyearth.org/) – Open-source global climate data sets.
+    | - [Climate TRACE](https://climatetrace.org/) – Emissions data by sector and geography using satellites and AI.
+    | - [Global Carbon Atlas](http://www.globalcarbonatlas.org/) – Interactive emissions data and carbon budgets.
+  }
+
+  section "Communities & Ecosystems" {
+    | - [My Climate Journey](https://www.mcjcollective.com/) – Community and podcast supporting climate founders and talent.
+    | - [Work on Climate](https://www.workonclimate.org/) – Professional community for climate-focused careers.
+    | - [AirMiners](https://www.airminers.org/) – Community for carbon removal entrepreneurs and engineers.
+    | - [Terra.do](https://www.terra.do/) – Climate-focused learning and job placement platform.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Sustainability](https://github.com/brandonhimpfen/awesome-sustainability)** – Tools and resources for environmental sustainability.
+    | - **[Awesome Carbon Accounting & Offsets](https://github.com/brandonhimpfen/awesome-carbon-accounting-and-offsets)** – Carbon tracking, marketplaces, and offset tools.
+    | - **[Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data)** – Curated list of high-quality open data resources.
+    | - **[Awesome Green Cloud Computing](https://github.com/brandonhimpfen/awesome-green-cloud-computing)** – Sustainable computing tools and platforms.
+    | - **[Awesome Open Science](https://github.com/brandonhimpfen/awesome-open-science)** – Collaborative and open-access scientific research.
   }
 
   section "Contribute" {
@@ -45,17 +105,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
