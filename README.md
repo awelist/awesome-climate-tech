@@ -1,33 +1,30 @@
-# Awesome Climate Tech [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Climate Tech
 
-[![DOI](https://zenodo.org/badge/1010864835.svg)](https://doi.org/10.5281/zenodo.19673090) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010864835.svg)](https://doi.org/10.5281/zenodo.19673090)
+
+## Table of Contents
+
+- [Overview & Reports](#overview-reports)
+- [Startups & Companies](#startups-companies)
+- [Carbon Removal & Sequestration](#carbon-removal-sequestration)
+- [Renewable Energy](#renewable-energy)
+- [Sustainable Agriculture & Food](#sustainable-agriculture-food)
+- [Circular Economy & Waste](#circular-economy-waste)
+- [Climate Finance & Carbon Markets](#climate-finance-carbon-markets)
+- [Climate Tech Accelerators](#climate-tech-accelerators)
+- [Open Data & APIs](#open-data-apis)
+- [Communities & Ecosystems](#communities-ecosystems)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of high-quality resources, startups, tools, and frameworks driving innovation in climate technology.
 
 Climate tech leverages technology to mitigate or adapt to climate change. This list includes innovations in carbon removal, clean energy, sustainable agriculture, circular economy, and more.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Overview & Reports](#overview--reports)
-- [Startups & Companies](#startups--companies)
-- [Carbon Removal & Sequestration](#carbon-removal--sequestration)
-- [Renewable Energy](#renewable-energy)
-- [Sustainable Agriculture & Food](#sustainable-agriculture--food)
-- [Circular Economy & Waste](#circular-economy--waste)
-- [Climate Finance & Carbon Markets](#climate-finance--carbon-markets)
-- [Climate Tech Accelerators](#climate-tech-accelerators)
-- [Open Data & APIs](#open-data--apis)
-- [Communities & Ecosystems](#communities--ecosystems)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Overview & Reports
 
@@ -107,7 +104,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data)** – Curated list of high-quality open data resources.
 - **[Awesome Green Cloud Computing](https://github.com/brandonhimpfen/awesome-green-cloud-computing)** – Sustainable computing tools and platforms.
 - **[Awesome Open Science](https://github.com/brandonhimpfen/awesome-open-science)** – Collaborative and open-access scientific research.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
@@ -116,4 +113,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
