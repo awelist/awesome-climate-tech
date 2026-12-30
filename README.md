@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010864835.svg)](https://doi.org/10.5281/zenodo.19673090)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010864835.svg)](https://doi.org/10.5281/zenodo.19673090)
 
 > A curated list of high-quality resources, startups, tools, and frameworks driving innovation in climate technology.
 
 Climate tech leverages technology to mitigate or adapt to climate change. This list includes innovations in carbon removal, clean energy, sustainable agriculture, circular economy, and more.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -99,11 +99,11 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome Sustainability](https://github.com/brandonhimpfen/awesome-sustainability)** – Tools and resources for environmental sustainability.
-- **[Awesome Carbon Accounting & Offsets](https://github.com/brandonhimpfen/awesome-carbon-accounting-and-offsets)** – Carbon tracking, marketplaces, and offset tools.
-- **[Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data)** – Curated list of high-quality open data resources.
-- **[Awesome Green Cloud Computing](https://github.com/brandonhimpfen/awesome-green-cloud-computing)** – Sustainable computing tools and platforms.
-- **[Awesome Open Science](https://github.com/brandonhimpfen/awesome-open-science)** – Collaborative and open-access scientific research.
+- [Awesome Sustainability](https://github.com/awelist/awesome-sustainability) – Tools and resources for environmental sustainability.
+- [Awesome Carbon Accounting & Offsets](https://github.com/awelist/awesome-carbon-accounting-and-offsets) – Carbon tracking, marketplaces, and offset tools.
+- [Awesome Open Data](https://github.com/awelist/awesome-open-data) – Curated list of high-quality open data resources.
+- [Awesome Green Cloud Computing](https://github.com/awelist/awesome-green-cloud-computing) – Sustainable computing tools and platforms.
+- [Awesome Open Science](https://github.com/awelist/awesome-open-science) – Collaborative and open-access scientific research.
 
 ## Contribute
 
